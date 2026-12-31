@@ -1,0 +1,86 @@
+[
+  {
+    "manufacturer": "Google",
+    "model": "Pixel 9",
+    "region": "Multiple regions",
+    "source": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED",
+      "esim": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "Google",
+    "model": "Pixel 9 Pro XL",
+    "region": "Multiple regions",
+    "source": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED",
+      "esim": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "OnePlus",
+    "model": "12",
+    "region": "India",
+    "source": "https://www.oneplus.com/in/12/specs",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "OnePlus",
+    "model": "13",
+    "region": "India",
+    "source": "https://www.oneplus.com/in/13/specs",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED",
+      "supports5GSA": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "OnePlus",
+    "model": "13R",
+    "region": "India",
+    "source": "https://www.oneplus.com/in/13r/specs",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "Xiaomi",
+    "model": "Redmi Note 13 5G",
+    "region": "India",
+    "source": "https://www.mi.com/in/product/redmi-note-13-5g/specs/",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "LISTED",
+      "dualSim": "LISTED",
+      "supports5GSA": "LISTED",
+      "supports5GNSA": "LISTED"
+    }
+  },
+  {
+    "manufacturer": "Xiaomi",
+    "model": "Redmi 13C",
+    "region": "India",
+    "source": "https://www.mi.com/in/product/redmi-13c/specs/",
+    "features": {
+      "supportsLTE": "LISTED",
+      "supports5G": "UNSUPPORTED",
+      "dualSim": "LISTED",
+      "supports5GSA": "UNSUPPORTED",
+      "supports5GNSA": "UNSUPPORTED"
+    }
+  }
+]

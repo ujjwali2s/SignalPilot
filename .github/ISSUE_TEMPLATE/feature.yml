@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a measurable improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and how to test it
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Permissions, network traffic, battery and privacy impact
+      description: Explain how the feature should work with permissions denied or measurements unavailable.

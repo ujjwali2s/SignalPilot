@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem in the app, SDK or dashboard.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Remove tokens, personal details, network names, IDs, addresses and locations. Use private vulnerability reporting for security issues.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit and edition
+      placeholder: 1.0.0-rc01 Standard
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS version and device type
+      description: Mention a physical device or emulator. Model is optional.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include which permissions were granted and the connection type if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

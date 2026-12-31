@@ -1,0 +1,1 @@
+{"productName":"SignalPilot","identifier":"org.signalpilot.desktop","build":{"frontendDist":"../dist","beforeBuildCommand":"npm run build"},"app":{"windows":[{"title":"SignalPilot","width":1040,"height":740}],"security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'"}},"bundle":{"active":false,"icon":["icons/icon.ico"]}}

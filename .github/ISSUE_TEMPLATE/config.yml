@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/ujjwali2s/SignalPilot/security/advisories/new
+    about: Report vulnerabilities and data leaks privately.
+  - name: Questions and ideas
+    url: https://github.com/ujjwali2s/SignalPilot/discussions
+    about: Ask for help or discuss a proposal.
+  - name: Contribute a device report
+    url: https://github.com/ujjwali2s/SignalPilot/blob/main/DEVICES.md
+    about: Review the privacy checklist and submit a validated observation through a fork.

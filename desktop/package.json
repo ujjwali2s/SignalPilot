@@ -1,0 +1,1 @@
+{"name":"signalpilot-desktop","private":true,"version":"1.0.0-rc.1","scripts":{"build":"vite build","native":"tauri build --no-bundle"},"dependencies":{"react":"^19.2.0","react-dom":"^19.2.0","@tauri-apps/api":"^2"},"devDependencies":{"vite":"^7","@tauri-apps/cli":"^2"}}
