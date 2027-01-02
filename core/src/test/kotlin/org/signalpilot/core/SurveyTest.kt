@@ -37,4 +37,16 @@ class SurveyTest {
         assertEquals(2, c.single { it.number == 48 }.overlap)
         assertEquals(1, c.last().number)
     }
+
+    @Test fun specialFrequenciesAndUnsupportedAreHandled() {
+        val result = channels(listOf(
+            AirSignal(2484, -60),
+            AirSignal(5935, -55),
+            AirSignal(8000, -70)
+        ))
+
+        assertEquals(14, result.single { it.mhz == 2484 }.number)
+        assertEquals(2, result.single { it.mhz == 5935 }.number)
+        assertFalse(result.any { it.mhz == 8000 })
+    }
 }
